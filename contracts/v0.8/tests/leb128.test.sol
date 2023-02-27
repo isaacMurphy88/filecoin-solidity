@@ -20,6 +20,8 @@
 pragma solidity ^0.8.17;
 
 import "../utils/Leb128.sol";
+import "../utils/FilAddresses.sol";
+import "../types/CommonTypes.sol";
 import "../external/Buffer.sol";
 
 /// @notice This file is meant to serve as a deployable contract of the Leb128 lib, as the library by itself is not.
@@ -36,5 +38,4 @@ contract Leb128Test {
 
         require(keccak256(result.buf) == keccak256(expected), "'624485' is not returning 'e58e26'");
     }
-
 }
